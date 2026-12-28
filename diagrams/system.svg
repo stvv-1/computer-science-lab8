@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="540" viewBox="0 0 1080 540"><title>Практикум. Потоки данных по E1</title><rect width="1080" height="540" fill="white"/><g text-anchor="middle" font-family="Arial, sans-serif" fill="#163249">
+<text x="112.5" y="35.25" font-size="15" fill="#163249">КЛИЕНТ</text>
+<text x="475.0" y="35.25" font-size="15" fill="#163249">СЕРВЕР</text>
+<text x="275.0" y="72.95" font-size="17" fill="#a74716">Граница доверия</text>
+<polyline points="275,88 275,201" stroke="#bc5821" stroke-width="2" fill="none" stroke-dasharray="7 6"/>
+<polyline points="275,345 275,513" stroke="#bc5821" stroke-width="2" fill="none" stroke-dasharray="7 6"/>
+<rect x="15" y="180" width="195" height="180" rx="10" stroke="#375972" stroke-width="1.6" fill="#e7effb"/>
+<text x="112.5" y="220.60000000000002" font-size="16" fill="#163249">Браузер</text>
+<text x="112.5" y="242.60000000000002" font-size="16" fill="#163249"> </text>
+<text x="112.5" y="264.6" font-size="16" fill="#163249">Студент</text>
+<text x="112.5" y="286.6" font-size="16" fill="#163249">Назначенный</text>
+<text x="112.5" y="308.6" font-size="16" fill="#163249">преподаватель</text>
+<text x="112.5" y="330.6" font-size="16" fill="#163249">Администратор</text>
+<rect x="342" y="227" width="105" height="86" rx="10" stroke="#375972" stroke-width="1.6" fill="#d9f3ed"/>
+<text x="394.5" y="277.0" font-size="20" fill="#163249">API</text>
+<rect x="557" y="227" width="146" height="86" rx="10" stroke="#375972" stroke-width="1.6" fill="#d9f3ed"/>
+<text x="630.0" y="275.95" font-size="17" fill="#163249">Приложение</text>
+<rect x="858" y="75" width="200" height="84" rx="10" stroke="#375972" stroke-width="1.6" fill="#e7effb"/>
+<text x="958.0" y="123.3" font-size="18" fill="#163249">База отчётов</text>
+<rect x="858" y="228" width="200" height="84" rx="10" stroke="#375972" stroke-width="1.6" fill="#e7effb"/>
+<text x="958.0" y="264.3" font-size="18" fill="#163249">Хранилище</text>
+<text x="958.0" y="288.3" font-size="18" fill="#163249">файлов</text>
+<rect x="858" y="381" width="200" height="84" rx="10" stroke="#375972" stroke-width="1.6" fill="#fff0d9"/>
+<text x="958.0" y="429.3" font-size="18" fill="#163249">Журнал</text>
+<polyline points="210,249 342,249" stroke="#375972" stroke-width="2" fill="none" />
+<polygon points="342,249 332,244 332,254" fill="#375972"/>
+<polyline points="210,291 342,291" stroke="#375972" stroke-width="2" fill="none"/>
+<polygon points="210,291 220,286 220,296" fill="#375972"/>
+<text x="276.0" y="231.25" font-size="15" fill="#163249">Запрос</text>
+<text x="276.0" y="320.25" font-size="15" fill="#163249">Ответ</text>
+<polyline points="447,270 557,270" stroke="#375972" stroke-width="2" fill="none" />
+<polygon points="557,270 547,265 547,275" fill="#375972"/>
+<polygon points="447,270 457,265 457,275" fill="#375972"/>
+<text x="502.0" y="230.9" font-size="14" fill="#163249">Данные</text>
+<text x="502.0" y="250.9" font-size="14" fill="#163249">и результат</text>
+<polyline points="703,244 730,244 730,117 858,117" stroke="#375972" stroke-width="2" fill="none" />
+<polygon points="858,117 848,112 848,122" fill="#375972"/>
+<polygon points="703,244 713,239 713,249" fill="#375972"/>
+<polyline points="703,270 858,270" stroke="#375972" stroke-width="2" fill="none" />
+<polygon points="858,270 848,265 848,275" fill="#375972"/>
+<polygon points="703,270 713,265 713,275" fill="#375972"/>
+<polyline points="703,296 730,296 730,423 858,423" stroke="#375972" stroke-width="2" fill="none" />
+<polygon points="858,423 848,418 848,428" fill="#375972"/>
+<text x="794.0" y="79.75" font-size="15" fill="#163249">Отчёты</text>
+<text x="794.0" y="100.75" font-size="15" fill="#163249">и оценки</text>
+<text x="794.0" y="251.25" font-size="15" fill="#163249">Файлы</text>
+<text x="794.0" y="404.25" font-size="15" fill="#163249">События</text>
+<text x="130.5" y="417.25" font-size="15" fill="#163249">Поля запроса задаёт</text>
+<text x="130.5" y="438.25" font-size="15" fill="#163249">пользователь. Права надо</text>
+<text x="130.5" y="459.25" font-size="15" fill="#163249">проверять на сервере.</text>
+</g></svg>
